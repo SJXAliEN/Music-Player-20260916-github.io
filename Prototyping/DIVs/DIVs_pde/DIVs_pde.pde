@@ -191,7 +191,7 @@ rect(LoopOneX + LoopOneWidth * 0.25, LoopOneY + LoopOneHeight * 0.25, LoopOneWid
 rect(LoopOneX + LoopOneWidth * 0.375, LoopOneY + LoopOneHeight * 0.375, LoopOneWidth * 0.25, LoopOneHeight * 0.25);
 
 fill(255);
-stroke(0);
+
 strokeWeight(1);
 triangle(
   LoopOneX + LoopOneWidth * 0.75, LoopOneY + LoopOneHeight * 0.125,
@@ -229,7 +229,6 @@ float ShuffleHeight = appHeight * 2 / paperHeight;
 rect(ShuffleX, ShuffleY, ShuffleWidth, ShuffleHeight);
 
 stroke(255);
-stroke(0);
 strokeWeight(3);
 
 line(ShuffleX + ShuffleWidth * 0.25, ShuffleY + ShuffleHeight * 0.25, ShuffleX + ShuffleWidth * 0.75, ShuffleY + ShuffleHeight * 0.75);
